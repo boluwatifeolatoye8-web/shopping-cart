@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f4ef">
+    <title>Daily Goods — Shopping List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Daily Goods home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M5 8h14l-1.2 12H6.2L5 8Z"></path>
+                        <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+                    </svg>
+                </span>
+                <span>daily<span class="brand-light">goods</span></span>
+            </a>
+            <span class="topbar-note"><span class="status-dot"></span> YOUR PERSONAL SHOPPING LIST</span>
+        </header>
+
+        <section class="intro" aria-labelledby="page-title">
+            <div class="intro-copy">
+                <p class="kicker">A little more organized</p>
+                <h1 id="page-title">Make room for<br><span>what matters.</span></h1>
+                <p class="intro-description">Keep the essentials close and your next shop simple.</p>
+            </div>
+            <div class="illustration" aria-hidden="true">
+                <div class="sun"></div>
+                <div class="leaf leaf-one"></div>
+                <div class="leaf leaf-two"></div>
+                <div class="grocery-bag">
+                    <div class="bag-handle"></div>
+                    <div class="bag-front">
+                        <span class="bag-orange"></span>
+                        <span class="bag-greens"></span>
+                        <span class="bag-loaf"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="workspace" id="cart" aria-labelledby="list-title">
+            <div class="workspace-header">
+                <div>
+                    <p class="kicker">The essentials</p>
+                    <h2 id="list-title">Your shopping list</h2>
+                </div>
+                <span class="list-badge">READY WHEN YOU ARE</span>
+            </div>
+
+            <div class="add-row">
+                <label class="sr-only" for="input">Item to add to your shopping list</label>
+                <span class="input-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 5v14M5 12h14"></path>
+                    </svg>
+                </span>
+                <input type="text" id="input" placeholder="Add something to your list..." autocomplete="off">
+                <button class="add-button" type="button" onclick="addItem()">Add item <span aria-hidden="true">→</span></button>
+            </div>
+
+            <div class="list-area">
+                <div class="list-label">
+                    <span>ITEMS TO PICK UP</span>
+                    <span class="list-decoration" aria-hidden="true">✳</span>
+                </div>
+                <div id="display" aria-live="polite"></div>
+            </div>
+
+            <div class="list-tools">
+                <span class="tools-label">LIST TOOLS</span>
+                <div class="tool-buttons">
+                    <button class="tool-button" type="button" onclick="addToFirstItem()">
+                        <span class="tool-icon" aria-hidden="true">↑</span>Add to first
+                    </button>
+                    <button class="tool-button" type="button" onclick="addToLastItem()">
+                        <span class="tool-icon" aria-hidden="true">↓</span>Add to last
+                    </button>
+                    <button class="tool-button" type="button" onclick="deleteFirstItem()">
+                        <span class="tool-icon" aria-hidden="true">−</span>Remove first
+                    </button>
+                    <button class="tool-button" type="button" onclick="deleteLastItem()">
+                        <span class="tool-icon" aria-hidden="true">−</span>Remove last
+                    </button>
+                </div>
+                <button class="clear-button" type="button" onclick="deleteAllItem()">
+                    <span aria-hidden="true">↺</span> Clear list
+                </button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <span>GOOD THINGS, WELL ORGANIZED.</span>
+            <span>ONE LIST AT A TIME <span aria-hidden="true">✳</span></span>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
